@@ -545,4 +545,22 @@ export const resourcesLearning: Resource[] = [
     status: "active",
     notes: "Ad-supported reference site.",
   },
+  {
+    id: "theoremos-lean4-practice",
+    name: "TheoremOS Lean 4 Practice",
+    url: "https://app.theoremos.top/practice.html?lang=en",
+    description:
+      "Replay a guided Lean 4 proof exercise in your browser. Review a proof plan, see why a tactic failed, and download a record of your choices as JSON.",
+    category: "education",
+    subcategory: "Memory & Practice",
+    tags: ["lean4", "mathematics", "theorem-proving", "formal-verification"],
+    platforms: ["Web"],
+    pricing: "free",
+    license: "AGPL-3.0-only",
+    sourceUrl: "https://github.com/HuggingMath/theorem-os",
+    openSource: true,
+    verifiedAt: "2026-11-30",
+    status: "active",
+    notes: "No account or API key is needed. The exercise replays saved Lean checks.",
+  },
 ];
