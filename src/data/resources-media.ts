@@ -620,4 +620,20 @@ export const resourcesMedia: Resource[] = [
     verifiedAt: V,
     status: "active",
   },
+  {
+    id: "ant-games",
+    name: "Ant Games",
+    url: "https://antgames.ai",
+    description:
+      "Four original free browser games with no sign-up or install: Warship Workshop (3D warship auto battler), Bridge Stress Test (physics bridge sim), Scarecrow Smasher (arena brawler), and Star Against the Dark (orbital roguelite).",
+    category: "gaming",
+    subcategory: "Free & Indie Games",
+    tags: ["browser-games", "indie", "strategy", "physics", "roguelite"],
+    platforms: ["Web"],
+    pricing: "free",
+    openSource: false,
+    verifiedAt: "2026-12-02",
+    status: "active",
+    notes: "Ad-supported free browser games with no pay-to-win and no account required.",
+  },
 ];
