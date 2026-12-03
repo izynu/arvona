@@ -4133,6 +4133,27 @@
       "status": "active"
     },
     {
+      "id": "glorymanager",
+      "name": "GloryManager",
+      "url": "https://glorymanager.com",
+      "description": "A directory of online sports management games, browsable by sport and platform, with information and links to each game's official site.",
+      "category": "misc",
+      "subcategory": "Discovery & Search",
+      "tags": [
+        "games",
+        "sports",
+        "management",
+        "discovery"
+      ],
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "free",
+      "verifiedAt": "2026-12-03",
+      "status": "active",
+      "notes": "Individual games may have their own pricing. Reviews and game submissions require an account."
+    },
+    {
       "id": "hacker-news",
       "name": "Hacker News",
       "url": "https://news.ycombinator.com",
@@ -4263,7 +4284,7 @@
     }
   ],
   "stats": {
-    "total": 174,
+    "total": 175,
     "byCategory": {
       "ai-dev-tools": 11,
       "privacy-security": 12,
@@ -4278,10 +4299,10 @@
       "web-internet": 12,
       "platform-tools": 20,
       "science-reference": 13,
-      "misc": 7
+      "misc": 8
     },
     "openSource": 87,
     "featured": 19,
-    "lastVerified": "2026-10-19"
+    "lastVerified": "2026-12-03"
   }
 }

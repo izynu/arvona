@@ -930,6 +930,21 @@ export const resourcesCreation: Resource[] = [
     status: "active",
   },
   {
+    id: "glorymanager",
+    name: "GloryManager",
+    url: "https://glorymanager.com",
+    description:
+      "A directory of online sports management games, browsable by sport and platform, with information and links to each game's official site.",
+    category: "misc",
+    subcategory: "Discovery & Search",
+    tags: ["games", "sports", "management", "discovery"],
+    platforms: ["Web"],
+    pricing: "free",
+    verifiedAt: "2026-12-03",
+    status: "active",
+    notes: "Individual games may have their own pricing. Reviews and game submissions require an account.",
+  },
+  {
     id: "tinywow",
     name: "TinyWow",
     url: "https://tinywow.com",
