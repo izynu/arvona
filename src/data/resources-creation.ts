@@ -12,6 +12,20 @@ const V = "2026-10-19";
 export const resourcesCreation: Resource[] = [
   // ------------------------------------------------------------ Creative & Design
   {
+    id: "photo-tool-shed",
+    name: "Photo Tool Shed",
+    url: "https://phototoolshed.com/",
+    description:
+      "Resize, crop, compress, and convert photos in a browser. The tools are free, need no account, and process images on the device.",
+    category: "creative-design",
+    subcategory: "Image & Photo",
+    tags: ["photo", "image editing", "image conversion", "compression"],
+    platforms: ["Web"],
+    pricing: "free",
+    verifiedAt: "2026-12-09",
+    status: "active",
+  },
+  {
     id: "gimp",
     name: "GIMP",
     url: "https://www.gimp.org",
