@@ -732,4 +732,21 @@ export const resourcesTools: Resource[] = [
     verifiedAt: V,
     status: "active",
   },
+  {
+    id: "bestjson",
+    name: "BestJSON",
+    url: "https://bestjson.com/",
+    description:
+      "Format and validate saved JSON in the browser while preserving original number tokens, without installing an app or creating an account.",
+    category: "web-internet",
+    subcategory: "Utilities",
+    tags: ["json", "formatter", "validation", "developer"],
+    platforms: ["Web"],
+    pricing: "free",
+    openSource: false,
+    verifiedAt: "2026-12-29",
+    status: "active",
+    notes:
+      "Hosted proprietary tool; the website uses analytics. JSON input is processed locally. Quote large identifiers before structural conversion, as the formatter warning advises.",
+  },
 ];
