@@ -545,4 +545,21 @@ export const resourcesLearning: Resource[] = [
     status: "active",
     notes: "Ad-supported reference site.",
   },
+  {
+    id: "open-business-school",
+    name: "Open Business School",
+    url: "https://adamailiu.github.io/ai-business-decisions/",
+    description:
+      "A free business course with 36 fictional cases in English and Chinese, editable Excel workbooks, and an offline reader.",
+    category: "education",
+    subcategory: "Courses & Curriculum",
+    tags: ["business", "education", "english", "chinese", "excel"],
+    platforms: ["Web"],
+    pricing: "free",
+    license: "CC-BY-4.0",
+    sourceUrl: "https://github.com/AdamAIliu/ai-business-decisions",
+    openSource: true,
+    verifiedAt: "2026-12-31",
+    status: "active",
+  },
 ];
