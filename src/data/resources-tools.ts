@@ -732,4 +732,18 @@ export const resourcesTools: Resource[] = [
     verifiedAt: V,
     status: "active",
   },
+  {
+    id: "zetrenoid",
+    name: "Zetrenoid",
+    url: "https://zetrenoid.com",
+    description:
+      "Clean, validate, merge, and convert CSV, Excel, Parquet, JSONL, and SQLite files in the browser without installing anything or creating an account.",
+    category: "web-internet",
+    subcategory: "Utilities",
+    tags: ["csv", "excel", "parquet", "sqlite", "data", "converter", "privacy"],
+    platforms: ["Web"],
+    pricing: "free",
+    verifiedAt: "2027-01-01",
+    status: "active",
+  },
 ];
